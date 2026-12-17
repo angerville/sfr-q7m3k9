@@ -1,2 +1,4 @@
 build.py
 v/*.mp4
+publish.sh
+v720/
