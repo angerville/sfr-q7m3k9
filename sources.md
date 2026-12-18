@@ -146,3 +146,19 @@
 
 ## 중복 확인
 - 연필·볼링공·단풍잎(G), 카유보트·터너·눈 속의 사냥꾼(H), 기름 불·얼음판·차 안 강아지(I), 구름 솜사탕·화산 케이크·무지개 미끄럼틀(J), 피자×파인애플·땅콩버터×피클·핫초코×치즈(K)는 Dot 33편, V2 16편(파일 이름), final 5편, G4~K8과 소재 수준에서 대조해 겹치지 않게 골랐다.
+
+# G12~K14 (2026-12-18 5차 추가분)
+- 다른 세션(sf-review-a3c9135e)의 G4~K12 목록과 대조해 겹친 5편(빗방울·이삭 줍는 여인들·낯선 개·별 스티커·감자칩×초콜릿)은 연·작은 거리·세제 캡슐·구름 양떼·오이×꿀로 바꿨다.
+- J12~J14는 상상 장면이라 출처 해당 없음.
+
+## I12 — 세탁 세제 캡슐
+- America's Poison Centers: https://poisoncenters.org/track/laundry-detergent-packets (CPSC는 자동 접속 차단 403)
+- 화면 "Touched one? Call Poison Help 1-800-222-1222". "CANDY?"는 질문형 제목이며 원문 주장은 아니다. B 보기 "TELL AN ADULT"는 원문 문장이 아니라 연출상 행동이다.
+
+## I13 — 끊어진 전깃줄
+- American Red Cross: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html
+- NWS: https://www.weather.gov/safety/wind-during / Ready.gov: https://www.ready.gov/thunderstorms-lightning, https://www.ready.gov/tornadoes ("Stay clear of fallen power lines or broken utility lines.")
+- 마지막 문구 "Call 911 and report it right away."는 적십자와 Ready.gov 문장을 합친 표현이다.
+
+## I14 — 더위 속 어지러움
+- NWS: https://www.weather.gov/safety/heat-illness, https://www.weather.gov/safety/heat-during ("Rest and cool down in the shade during breaks") (CDC는 자동 접속 차단 403)
