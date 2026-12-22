@@ -1,6 +1,6 @@
 {
 "series": {
-"CL": "CL 배치 (03, 02, 01 순서)",
+"CL": "CL 배치 (04, 03, 02, 01 순서)",
 "A": "작은 동물의 구조 미션",
 "B": "진짜 써먹는 집안 기술",
 "C": "관찰·착시·기억 퀴즈",
@@ -15,9 +15,79 @@
 },
 "items": [
 {
-"id": "CL-N005",
+"id": "CL-P001",
 "s": "CL",
 "n": 1,
+"title": "HOW DID THEY WAKE BEFORE ALARMS?",
+"desc": "초에 박은 못이 녹아 떨어지며 햄스터를 깨우는 촛불 알람, 그리고 오늘의 스누즈",
+"dur": 15.0,
+"fix": "검수 후보 · 자체 92점",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch04/CL-P001.mp4",
+"poster": "v/CL-P001.webp",
+"w": "CL",
+"batch": "04",
+"sha256": "89eb2c988ef3d33461937dc4df90c08b77b9f683e5e9d7c1cdc12503d23fa11f"
+},
+{
+"id": "CL-P002",
+"s": "CL",
+"n": 2,
+"title": "HOT GLASS DISH: WHERE TO PUT IT?",
+"desc": "뜨거운 유리그릇을 젖은 곳과 마른 수건에 놓았을 때의 차이",
+"dur": 15.0,
+"fix": "검수 후보 · 자체 88점",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch04/CL-P002.mp4",
+"poster": "v/CL-P002.webp",
+"w": "CL",
+"batch": "04",
+"sha256": "33cd48f0eb1ff51a1781996e661785403752149dd31268dad2f4337bf297ca5f"
+},
+{
+"id": "CL-P003",
+"s": "CL",
+"n": 3,
+"title": "WHAT IF NOTHING COULD BREAK?",
+"desc": "아무것도 깨지지 않는 세상에서 물건을 떨어뜨리다 직접 뛰어내리는 고양이",
+"dur": 15.0,
+"fix": "검수 후보 · 자체 93점",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch04/CL-P003.mp4",
+"poster": "v/CL-P003.webp",
+"w": "CL",
+"batch": "04",
+"sha256": "f8ef6e74456e197a459571b59b2510d9d8ed72340914bf3485037cd0e6865504"
+},
+{
+"id": "CL-P004",
+"s": "CL",
+"n": 4,
+"title": "I'M THE LAST COOKIE",
+"desc": "쿠키 통 바닥에 남은 마지막 쿠키의 눈으로 본 고양이의 습격",
+"dur": 15.2,
+"fix": "검수 후보 · 자체 94점",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch04/CL-P004.mp4",
+"poster": "v/CL-P004.webp",
+"w": "CL",
+"batch": "04",
+"sha256": "fe424a5ffe7699cfb4a6ebef3a777f31c46f3417788043d48b87bd0413c8ce68"
+},
+{
+"id": "CL-P005",
+"s": "CL",
+"n": 5,
+"title": "IT'S JUST A BOWL. FLIP IT.",
+"desc": "뒤집으면 얼굴이 되는 채소 그릇, 아르침볼도의 1590년경 그림",
+"dur": 15.0,
+"fix": "검수 후보 · 자체 91점",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch04/CL-P005.mp4",
+"poster": "v/CL-P005.webp",
+"w": "CL",
+"batch": "04",
+"sha256": "c26724b53e69c8de9e13f4caa980afbb1505e9b06beab3c30f8b3c82b6317ed9"
+},
+{
+"id": "CL-N005",
+"s": "CL",
+"n": 6,
 "title": "WHICH ROAD WINS?",
 "desc": "물리 예측 퀴즈 · 직선, 곡선, 급경사 중 가장 먼저 도착하는 길은? 가장 짧은 길이 가장 빠르지 않음",
 "dur": "15.4",
@@ -30,7 +100,7 @@
 {
 "id": "CL-N004",
 "s": "CL",
-"n": 2,
+"n": 7,
 "title": "WHICH WAY IS IT TURNING?",
 "desc": "오목한 얼굴 가면이 도는 방향을 반대로 보게 되는 착시. 젤리를 부어 안쪽이 파였다는 것을 보여 준다.",
 "dur": "16.0",
@@ -43,7 +113,7 @@
 {
 "id": "CL-N001",
 "s": "CL",
-"n": 3,
+"n": 8,
 "title": "WHO TURNS OFF THE FRIDGE LIGHT?",
 "desc": "터무니없는 상상 · 냉장고 불을 끄는 꼬마 설인이 케이크를 먹다가 문이 열리자 달걀 사이에 숨는다.",
 "dur": "14.5",
@@ -56,7 +126,7 @@
 {
 "id": "CL-N002",
 "s": "CL",
-"n": 4,
+"n": 9,
 "title": "WHY ALWAYS BUTTER DOWN?",
 "desc": "생활 속 원리 · 식탁에서 떨어진 토스트는 반 바퀴만 돌아 버터가 아래로 간다. 고양이가 식탁을 3m로 늘려 한 바퀴를 채운다.",
 "dur": "15.9",
@@ -69,7 +139,7 @@
 {
 "id": "CL-N003",
 "s": "CL",
-"n": 5,
+"n": 10,
 "title": "WHERE DO LOST SOCKS GO?",
 "desc": "생활 속 불편과 해결 · 세탁기에서 사라진 양말 한 짝은 문 고무 틈에 끼어 있는 경우가 많다. 세탁기를 반으로 잘라 들어가는 길을 보여 준다.",
 "dur": "15.8",
@@ -82,7 +152,7 @@
 {
 "id": "CL-A001",
 "s": "CL",
-"n": 6,
+"n": 11,
 "title": "NOBODY WANTED TO HELP HIM",
 "desc": "A 작은 동물 구조 · 비 맞는 아기 거미를 무당벌레가 돕고, 떨어지는 무당벌레를 거미가 거미줄을 타고 구함",
 "dur": "14.7",
@@ -95,7 +165,7 @@
 {
 "id": "CL-B002",
 "s": "CL",
-"n": 7,
+"n": 12,
 "title": "YOU TIE THEM WRONG",
 "desc": "B 생활 속 불편과 해결 · 신발끈이 자꾸 풀리는 이유: 첫 매듭 방향 하나만 바꾸면 리본이 똑바로 눕고 더 오래 버팀",
 "dur": "16.0",
@@ -108,7 +178,7 @@
 {
 "id": "CL-C002",
 "s": "CL",
-"n": 8,
+"n": 13,
 "title": "CLOSE ONE EYE",
 "desc": "C 착시 · 한쪽 눈을 감으면 권투 글러브가 화면 밖으로 나오는 듯 보임. 끝에 옆에서 비밀 공개",
 "dur": "14.6",
@@ -121,7 +191,7 @@
 {
 "id": "CL-G001",
 "s": "CL",
-"n": 9,
+"n": 14,
 "title": "BLACK SAUCE ON ICE CREAM?!",
 "desc": "G 괴상한 음식 조합 · 바닐라 아이스크림 위 까만 소스의 정체 맞히기: 간장 (우유·대두·밀 포함)",
 "dur": "14.4",
@@ -134,7 +204,7 @@
 {
 "id": "CL-H002",
 "s": "CL",
-"n": 10,
+"n": 15,
 "title": "CAN IT SPOT A FAKE COIN?",
 "desc": "H 기계 작동 원리 · 자판기는 동전을 코일로 검사함. 겉은 같고 속이 다른 가짜를 걸러 냄",
 "dur": "15.9",
@@ -147,7 +217,7 @@
 {
 "id": "CL-B001",
 "s": "CL",
-"n": 11,
+"n": 16,
 "title": "WHERE'S THE TAPE END?",
 "desc": "B 생활 속 불편과 해결 · 투명 테이프 끝 찾기: 끝에 종이 클립을 끼워 두고 한 번에 뜯어 상자를 봉함",
 "dur": "14.6",
@@ -160,7 +230,7 @@
 {
 "id": "CL-C001",
 "s": "CL",
-"n": 12,
+"n": 17,
 "title": "WHERE IS THE BALL?",
 "desc": "C 관찰 퀴즈 · 컵 섞기: 섞는 도중 공이 옆 컵으로 넘어감. 정답은 하나, 슬로 리플레이로 확인",
 "dur": "15.5",
@@ -173,7 +243,7 @@
 {
 "id": "CL-H001",
 "s": "CL",
-"n": 13,
+"n": 18,
 "title": "WHAT LOCKS A STITCH?",
 "desc": "H 기계 작동 원리 · 재봉틀 단면: 회전 훅이 윗실 고리를 북 둘레로 넘겨 밑실과 맞물리게 함",
 "dur": "15.2",
