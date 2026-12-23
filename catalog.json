@@ -33,14 +33,14 @@
 "s": "CL",
 "n": 2,
 "title": "HOW DOES A CLOCK TICK?",
-"desc": "시계가 똑딱거리는 까닭: 무게추가 돌리는 바퀴의 톱니를 앵커가 좌우로 번갈아 잡는 소리",
-"dur": "15.0",
+"desc": "시계가 똑딱거리는 까닭: 추가 흔드는 앵커가 바퀴의 톱니를 좌우로 번갈아 잡는 소리",
+"dur": "23.5",
 "fix": "검수 후보 · 자체 95점 · Opus 5.6 high",
 "src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch09/CL-U001.mp4",
 "poster": "v/CL-U001.webp",
 "w": "CL",
 "batch": "09",
-"sha256": "9e16136c6a2320a8093071ffd23ad0d5faf935663891eeeb7f35977330280d11"
+"sha256": "816a4a7cc074cd1d03d8c8c4c1a879650621b738a972d7330bafef6c6a2dba9d"
 },
 {
 "id": "CL-U003",
