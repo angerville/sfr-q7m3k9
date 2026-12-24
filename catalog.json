@@ -1,6 +1,6 @@
 {
 "series": {
-"CL": "CL 배치 (15_dot_astra, 14_dot_astra, 13_dot_astra, 12_dot_astra, 11, 10, 09, 08, 07, 06, 05, 04, 03, 02, 01 순서)",
+"CL": "CL 배치 (16_dot_astra, 15_dot_astra, 14_dot_astra, 13_dot_astra, 12_dot_astra, 11, 10, 09, 08, 07, 06, 05, 04, 03, 02, 01 순서)",
 "A": "작은 동물의 구조 미션",
 "B": "진짜 써먹는 집안 기술",
 "C": "관찰·착시·기억 퀴즈",
@@ -15,9 +15,79 @@
 },
 "items": [
 {
-"id": "CL-X239",
+"id": "CL-X244",
 "s": "CL",
 "n": 1,
+"title": "NO GLUE?",
+"desc": "흡착 훅 편심 레버·고무막·외기압·탭 해제",
+"dur": 12.6,
+"fix": "Astra 6.2 Ultra / RTX 2060 N32 / 90점, 무음 검수 후보",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch16_dot_astra/CL-X244.mp4",
+"poster": "v/CL-X244.webp",
+"w": "CL",
+"batch": "16_dot_astra",
+"sha256": "bf63e3a9ab955009383f2ab53ca51117b63a3b3af46ac86c9798b8573a8641d5"
+},
+{
+"id": "CL-X245",
+"s": "CL",
+"n": 2,
+"title": "WHY DOES IT STAY UP?",
+"desc": "롤블라인드 구슬 체인과 스프링 클러치",
+"dur": 12.1,
+"fix": "Astra 6.2 Ultra / RTX 2060 N32 / 87점, 무음 검수 후보",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch16_dot_astra/CL-X245.mp4",
+"poster": "v/CL-X245.webp",
+"w": "CL",
+"batch": "16_dot_astra",
+"sha256": "674a03e66ef26862ee0c862274b4bb31aec6c2ec357708f89a8b97cf688cf16c"
+},
+{
+"id": "CL-X246",
+"s": "CL",
+"n": 3,
+"title": "WHY DO THESE WHEELS SWIVEL?",
+"desc": "쇼핑카트 캐스터의 오프셋 축과 자동 정렬",
+"dur": 12.6,
+"fix": "Astra 6.2 Ultra / RTX 2060 N32 / 90점, 무음 검수 후보",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch16_dot_astra/CL-X246.mp4",
+"poster": "v/CL-X246.webp",
+"w": "CL",
+"batch": "16_dot_astra",
+"sha256": "ec1bec581615b3692c6af60e14c6ed3743542692aeaed5794a1e0f800957cb5f"
+},
+{
+"id": "CL-X247",
+"s": "CL",
+"n": 4,
+"title": "WHICH BOX IS HIDDEN?",
+"desc": "두 거울의 반사 단서를 보고 숨은 보석함 찾기",
+"dur": 13.2333,
+"fix": "Astra 6.2 Ultra / RTX 2060 N32 / 89점, 무음 검수 후보",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch16_dot_astra/CL-X247.mp4",
+"poster": "v/CL-X247.webp",
+"w": "CL",
+"batch": "16_dot_astra",
+"sha256": "5c26a32072566b462002fe6b5f10d9f9befed6ed4191a4e14a7ae075ebd98fac"
+},
+{
+"id": "CL-X248",
+"s": "CL",
+"n": 5,
+"title": "WHICH HOUSE GETS THE BOX?",
+"desc": "두 번 회전한 배달 밴의 경로와 시점 반전 퀴즈",
+"dur": 13.1667,
+"fix": "Astra 6.2 Ultra / RTX 2060 N32 / 90점, 무음 검수 후보",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch16_dot_astra/CL-X248.mp4",
+"poster": "v/CL-X248.webp",
+"w": "CL",
+"batch": "16_dot_astra",
+"sha256": "4f08f70f029dc335fbfcc6a0f5f1b18458325884c9204051e38b88ef2e260746"
+},
+{
+"id": "CL-X239",
+"s": "CL",
+"n": 6,
 "title": "SCOOP SECRET?",
 "desc": "아이스크림 스쿱의 래크·피니언과 반원 스크레이퍼 작동",
 "dur": 12.6,
@@ -31,7 +101,7 @@
 {
 "id": "CL-X240",
 "s": "CL",
-"n": 2,
+"n": 7,
 "title": "WHERE DOES CHEESE GO?",
 "desc": "회전식 치즈 그레이터 타공 드럼과 출구 원리",
 "dur": 12.2,
@@ -45,7 +115,7 @@
 {
 "id": "CL-X241",
 "s": "CL",
-"n": 3,
+"n": 8,
 "title": "WHY DOES IT SNAP BACK?",
 "desc": "줄자의 코일 스프링과 마찰 잠금·해제 원리",
 "dur": 12.2,
@@ -59,7 +129,7 @@
 {
 "id": "CL-X242",
 "s": "CL",
-"n": 4,
+"n": 9,
 "title": "WHICH SHAPE MATCHES BOTH?",
 "desc": "두 직교투영으로 같은 입체 조형물 찾기",
 "dur": 12.9333,
@@ -73,7 +143,7 @@
 {
 "id": "CL-X243",
 "s": "CL",
-"n": 5,
+"n": 10,
 "title": "WHICH ENGINE DID YOU SEE?",
 "desc": "굴뚝 모양·연결 바퀴 개수 기억하는 기관차 관찰 퀴즈",
 "dur": 13.1667,
@@ -87,7 +157,7 @@
 {
 "id": "CL-X234",
 "s": "CL",
-"n": 6,
+"n": 11,
 "title": "DOUGH TO PASTA?",
 "desc": "수동 파스타 롤러: 반죽 압연에서 여덟 면발로 절단",
 "dur": 12.2333,
@@ -101,7 +171,7 @@
 {
 "id": "CL-X235",
 "s": "CL",
-"n": 7,
+"n": 12,
 "title": "WHAT MOVES THE LEGS?",
 "desc": "접이식 의자의 4절 링크와 고양이 착석",
 "dur": 12.6,
@@ -115,7 +185,7 @@
 {
 "id": "CL-X236",
 "s": "CL",
-"n": 8,
+"n": 13,
 "title": "HOW DOES IT CLEAN INSIDE?",
 "desc": "자석 어항 청소 패드의 극성·부력 원리",
 "dur": 12.2,
@@ -129,7 +199,7 @@
 {
 "id": "CL-X237",
 "s": "CL",
-"n": 9,
+"n": 14,
 "title": "FIND HEAVY AND LIGHT",
 "desc": "두 번의 저울 실험으로 무거운 것과 가벼운 것 찾기",
 "dur": 13.1667,
@@ -143,7 +213,7 @@
 {
 "id": "CL-X238",
 "s": "CL",
-"n": 10,
+"n": 15,
 "title": "WHICH TWO END ON TOP?",
 "desc": "세 번 뒤집은 보석함의 맨 위 두 개 기억·순열 퀴즈",
 "dur": 13.1667,
@@ -157,7 +227,7 @@
 {
 "id": "CL-X229",
 "s": "CL",
-"n": 11,
+"n": 16,
 "title": "NO HANDLE?",
 "desc": "손잡이 없는 서랍의 푸시·푸시 하트캠 원리",
 "dur": 12.2667,
@@ -171,7 +241,7 @@
 {
 "id": "CL-X230",
 "s": "CL",
-"n": 12,
+"n": 17,
 "title": "HOW DO GEARS COUNT?",
 "desc": "기계식 숫자 바퀴의 연쇄 자리올림",
 "dur": 12.7,
@@ -185,7 +255,7 @@
 {
 "id": "CL-X231",
 "s": "CL",
-"n": 13,
+"n": 18,
 "title": "HOW CAN A MIRROR DIM?",
 "desc": "주야간 룸미러의 쐐기형 유리 반사 원리",
 "dur": 12.3667,
@@ -199,7 +269,7 @@
 {
 "id": "CL-X232",
 "s": "CL",
-"n": 14,
+"n": 19,
 "title": "WHICH BLOCK FITS BOTH?",
 "desc": "두 관문을 회전 없이 통과하는 입체 추론 퀴즈",
 "dur": 13.5667,
@@ -213,7 +283,7 @@
 {
 "id": "CL-X233",
 "s": "CL",
-"n": 15,
+"n": 20,
 "title": "WHO STAMPED THIS COOKIE?",
 "desc": "두 도장 단서의 교집합 기억 퀴즈",
 "dur": 13.5667,
@@ -227,7 +297,7 @@
 {
 "id": "CL-X224",
 "s": "CL",
-"n": 16,
+"n": 21,
 "title": "TWIST TO LIFT?",
 "desc": "립스틱의 나선과 직선 슬롯 원리",
 "dur": 12.6,
@@ -241,7 +311,7 @@
 {
 "id": "CL-X225",
 "s": "CL",
-"n": 17,
+"n": 22,
 "title": "WHAT SHUTS THE HOOK?",
 "desc": "편직 바늘의 걸쇠와 새 실고리",
 "dur": 12.5,
@@ -255,7 +325,7 @@
 {
 "id": "CL-X226",
 "s": "CL",
-"n": 18,
+"n": 23,
 "title": "WHY DOES BAMBOO TIP?",
 "desc": "대나무 분수의 무게중심과 자동 반복",
 "dur": 12.5333,
@@ -269,7 +339,7 @@
 {
 "id": "CL-X227",
 "s": "CL",
-"n": 19,
+"n": 24,
 "title": "HOW MANY CUT EDGES?",
 "desc": "정육면체 절단면 추론 퀴즈",
 "dur": 12.2667,
@@ -283,7 +353,7 @@
 {
 "id": "CL-X228",
 "s": "CL",
-"n": 20,
+"n": 25,
 "title": "WHICH TWO GLOW AGAIN?",
 "desc": "5마리 중 두 마리 움직임 추적 퀴즈",
 "dur": 13.0333,
@@ -297,7 +367,7 @@
 {
 "id": "CL-W002",
 "s": "CL",
-"n": 21,
+"n": 26,
 "title": "How Does a Boat Climb a Hill?",
 "desc": "펌프도 크레인도 없이 물의 무게만으로 배를 올리는 갑문의 원리",
 "dur": "24.0",
@@ -311,7 +381,7 @@
 {
 "id": "CL-W005",
 "s": "CL",
-"n": 22,
+"n": 27,
 "title": "Where Do Escalator Steps Go?",
 "desc": "사라진 에스컬레이터 계단이 바닥 밑에서 뒤집혀 돌아오는 원리",
 "dur": "23.4",
@@ -325,7 +395,7 @@
 {
 "id": "CL-W001",
 "s": "CL",
-"n": 23,
+"n": 28,
 "title": "Why Do Seat Belts Suddenly Lock?",
 "desc": "급정거하면 쇠구슬이 굴러 레버를 밀고, 레버가 톱니를 붙잡아 안전벨트가 멈춘다",
 "dur": "22.5",
@@ -339,7 +409,7 @@
 {
 "id": "CL-W004",
 "s": "CL",
-"n": 24,
+"n": 29,
 "title": "Does One Fire Set Off Them All?",
 "desc": "뜨거워진 유리구 하나만 깨지면서 마개가 빠지고, 그 아래에만 물이 쏟아진다",
 "dur": "23.4",
@@ -353,7 +423,7 @@
 {
 "id": "CL-W003",
 "s": "CL",
-"n": 25,
+"n": 30,
 "title": "How Does a Piano Key Make a Note?",
 "desc": "건반이 해머를 던지고 바로 놓아 주기 때문에, 해머가 떨어진 줄이 계속 울린다",
 "dur": "24.0",
@@ -367,7 +437,7 @@
 {
 "id": "CL-V002",
 "s": "CL",
-"n": 26,
+"n": 31,
 "title": "WHAT IF ELEVATOR ROPES SNAP?",
 "desc": "엘리베이터 줄이 모두 끊기면? 빨라진 바퀴가 잠기고, 쐐기가 레일을 물어 칸을 세우는 원리",
 "dur": "17.5",
@@ -381,7 +451,7 @@
 {
 "id": "CL-V001",
 "s": "CL",
-"n": 27,
+"n": 32,
 "title": "WHY DOESN'T A MOTOR GET STUCK?",
 "desc": "전동기는 왜 자석에 붙어 멈추지 않을까? 갈라진 고리가 반 바퀴마다 전류를 뒤집어 당김을 밀어냄으로 바꾸는 원리",
 "dur": "24.0",
@@ -395,7 +465,7 @@
 {
 "id": "CL-V004",
 "s": "CL",
-"n": 28,
+"n": 33,
 "title": "HOW CAN ONE PAW LIFT A CAR?",
 "desc": "앞발 하나로 자동차를 드는 유압 잭: 좁은 피스톤을 여러 번 길게 누르면 넓은 피스톤이 큰 힘으로 조금씩 오르고, 구슬 밸브 두 개가 기름이 되돌아가지 못하게 막는다",
 "dur": "23.0",
@@ -409,7 +479,7 @@
 {
 "id": "CL-V005",
 "s": "CL",
-"n": 29,
+"n": 34,
 "title": "HOW DOES A SUBMARINE SINK?",
 "desc": "고양이 선장이 레버를 당기면 공기가 빠지고 탱크에 바닷물이 찹니다. 압축 공기로 물을 밀어내면 잠수함이 다시 떠오릅니다.",
 "dur": "21.5",
@@ -423,7 +493,7 @@
 {
 "id": "CL-V003",
 "s": "CL",
-"n": 30,
+"n": 35,
 "title": "WHERE DOES A FRIDGE SEND HEAT?",
 "desc": "수프에서 빠져나온 열은 어디로 갈까요? 주황색 점을 따라 냉장고 안에서 열을 흡수한 냉매가 뒤쪽 관에서 열을 내보내는 과정을 봅니다.",
 "dur": "27.0",
@@ -437,7 +507,7 @@
 {
 "id": "CL-U002",
 "s": "CL",
-"n": 31,
+"n": 36,
 "title": "HOW DOES AN ENGINE SPIN?",
 "desc": "엔진이 도는 원리. 흡입·압축·폭발·배기 네 단계 중 폭발만 피스톤을 밀고, 폭발 한 번에 크랭크가 두 바퀴 돈다.",
 "dur": "15.0",
@@ -451,7 +521,7 @@
 {
 "id": "CL-U001",
 "s": "CL",
-"n": 32,
+"n": 37,
 "title": "HOW DOES A CLOCK TICK?",
 "desc": "시계가 똑딱거리는 까닭: 추가 흔드는 앵커가 바퀴의 톱니를 좌우로 번갈아 잡는 소리",
 "dur": "23.5",
@@ -465,7 +535,7 @@
 {
 "id": "CL-U003",
 "s": "CL",
-"n": 33,
+"n": 38,
 "title": "THIS CUP EMPTIES ITSELF?!",
 "desc": "선을 넘게 따르면 저절로 전부 비는 피타고라스 컵. 되감아서 기둥 속의 휜 관(사이펀)을 보여 줌",
 "dur": "19.5",
@@ -479,7 +549,7 @@
 {
 "id": "CL-U004",
 "s": "CL",
-"n": 34,
+"n": 39,
 "title": "WHY DON'T THE WHEELS FIGHT?",
 "desc": "커브를 돌 때 좌우 바퀴가 서로 다른 속도로 도는 이유, 차동장치 톱니의 원리",
 "dur": "19.5",
@@ -493,7 +563,7 @@
 {
 "id": "CL-T001",
 "s": "CL",
-"n": 35,
+"n": 40,
 "title": "STUCK IN A DEEP HOLE!",
 "desc": "구덩이에 빠진 아기 오리, 물을 부어 구하기 (Sonnet 5.6 시험작)",
 "dur": "15.0",
@@ -507,7 +577,7 @@
 {
 "id": "CL-T002",
 "s": "CL",
-"n": 36,
+"n": 41,
 "title": "HOW DOES A PEN CLICK?",
 "desc": "볼펜은 왜 딸깍 하면 심이 나온 채로 있을까. 안쪽 톱니와 홈을 잘라 보여줌",
 "dur": "15.0",
@@ -521,7 +591,7 @@
 {
 "id": "CL-T003",
 "s": "CL",
-"n": 37,
+"n": 42,
 "title": "HOW DOES A PEN CLICK?",
 "desc": "딸깍 볼펜 안쪽을 잘라 봄. 노란 버튼이 밀면 빨간 부품이 45도씩 돌아, 한 번은 턱에 걸려 심이 나오고 다음 번은 홈으로 빠져 심이 들어감",
 "dur": "15.0",
@@ -535,7 +605,7 @@
 {
 "id": "CL-S001",
 "s": "CL",
-"n": 38,
+"n": 43,
 "title": "HE CAN'T SEE ANYTHING!",
 "desc": "컵이 머리에 낀 아기 고슴도치를 고양이가 구하는 방법",
 "dur": 15.0,
@@ -549,7 +619,7 @@
 {
 "id": "CL-S002",
 "s": "CL",
-"n": 39,
+"n": 44,
 "title": "WHAT'S ON THE WATERMELON?",
 "desc": "수박에 뿌린 흰 알갱이의 정체, 소금(더 달게 느껴질 수 있음)",
 "dur": 15.0,
@@ -563,7 +633,7 @@
 {
 "id": "CL-S003",
 "s": "CL",
-"n": 40,
+"n": 45,
 "title": "I'M THE TOOTHBRUSH",
 "desc": "칫솔이 직접 겪는 고양이의 양치 시간",
 "dur": 15.0,
@@ -577,7 +647,7 @@
 {
 "id": "CL-S004",
 "s": "CL",
-"n": 41,
+"n": 46,
 "title": "10 SECONDS BEFORE THE SCREAM",
 "desc": "비명이 아니라 귀를 막는 모습이라는 영국박물관 해석, 고양이는 상상",
 "dur": 15.0,
@@ -591,7 +661,7 @@
 {
 "id": "CL-S005",
 "s": "CL",
-"n": 42,
+"n": 47,
 "title": "JAR WON'T OPEN?",
 "desc": "안 열리는 병뚜껑에 숟가락으로 공기 넣기. 칼은 쓰지 말고 살살 들기",
 "dur": 15.0,
@@ -605,7 +675,7 @@
 {
 "id": "CL-R001",
 "s": "CL",
-"n": 43,
+"n": 48,
 "title": "WHY ONLY ONE GUMBALL?",
 "desc": "껌볼 기계가 손잡이를 돌릴 때마다 한 알만 내보내는 원리",
 "dur": 15.0,
@@ -619,7 +689,7 @@
 {
 "id": "CL-R002",
 "s": "CL",
-"n": 44,
+"n": 49,
 "title": "BEFORE ERASERS, THEY USED THIS",
 "desc": "고무지우개가 나오기 전에 빵으로 연필 자국을 지우던 방법",
 "dur": 15.0,
@@ -633,7 +703,7 @@
 {
 "id": "CL-R003",
 "s": "CL",
-"n": 45,
+"n": 50,
 "title": "FALLING KNIFE: CATCH OR DODGE?",
 "desc": "떨어지는 칼은 잡지 말고 손을 떼고 물러서야 하는 이유",
 "dur": 15.0,
@@ -647,7 +717,7 @@
 {
 "id": "CL-R004",
 "s": "CL",
-"n": 46,
+"n": 51,
 "title": "WHAT IF FAR MEANT TINY?",
 "desc": "멀리 있는 것이 정말로 작은 상상 속 세상의 고양이와 마을",
 "dur": 15.0,
@@ -661,7 +731,7 @@
 {
 "id": "CL-R005",
 "s": "CL",
-"n": 47,
+"n": 52,
 "title": "WHICH TILE IS DARKER?",
 "desc": "달라 보이지만 같은 색인 두 타일과 그림자 착시",
 "dur": 15.0,
@@ -675,7 +745,7 @@
 {
 "id": "CL-Q001",
 "s": "CL",
-"n": 48,
+"n": 53,
 "title": "TODDLER'S GRAPES: CUT WHICH WAY?",
 "desc": "아이에게 줄 포도는 가로가 아니라 세로로 두 번 잘라 네 조각으로 주는 이유",
 "dur": 15.0,
@@ -689,7 +759,7 @@
 {
 "id": "CL-Q002",
 "s": "CL",
-"n": 49,
+"n": 54,
 "title": "WHAT IF HEAVY WAS LIGHT?",
 "desc": "무거운 것은 가볍고 가벼운 것은 무거운 상상 속 세상의 코끼리와 깃털",
 "dur": 15.0,
@@ -703,7 +773,7 @@
 {
 "id": "CL-Q003",
 "s": "CL",
-"n": 50,
+"n": 55,
 "title": "SQUARE OR ROUND?",
 "desc": "앞에서는 네모, 거울에서는 동그라미로 보이는 통의 물결 테두리",
 "dur": 15.0,
@@ -717,7 +787,7 @@
 {
 "id": "CL-Q004",
 "s": "CL",
-"n": 51,
+"n": 56,
 "title": "HOT OUTSIDE. ICE COLD MIDDLE?",
 "desc": "전자레인지에 데울 때 가운데를 비우고 한 번 저어 고르게 데우는 방법",
 "dur": 15.0,
@@ -731,7 +801,7 @@
 {
 "id": "CL-Q005",
 "s": "CL",
-"n": 52,
+"n": 57,
 "title": "HOW DO GAS PUMPS KNOW TO STOP?",
 "desc": "주유기 끝의 작은 구멍이 연료에 막히면 저절로 멈추는 원리",
 "dur": 15.0,
@@ -745,7 +815,7 @@
 {
 "id": "CL-P001",
 "s": "CL",
-"n": 53,
+"n": 58,
 "title": "HOW DID THEY WAKE BEFORE ALARMS?",
 "desc": "초에 박은 못이 녹아 떨어지며 햄스터를 깨우는 촛불 알람, 그리고 오늘의 스누즈",
 "dur": 15.0,
@@ -759,7 +829,7 @@
 {
 "id": "CL-P002",
 "s": "CL",
-"n": 54,
+"n": 59,
 "title": "HOT GLASS DISH: WHERE TO PUT IT?",
 "desc": "뜨거운 유리그릇을 젖은 곳과 마른 수건에 놓았을 때의 차이",
 "dur": 15.0,
@@ -773,7 +843,7 @@
 {
 "id": "CL-P003",
 "s": "CL",
-"n": 55,
+"n": 60,
 "title": "WHAT IF NOTHING COULD BREAK?",
 "desc": "아무것도 깨지지 않는 세상에서 물건을 떨어뜨리다 직접 뛰어내리는 고양이",
 "dur": 15.0,
@@ -787,7 +857,7 @@
 {
 "id": "CL-P004",
 "s": "CL",
-"n": 56,
+"n": 61,
 "title": "I'M THE LAST COOKIE",
 "desc": "쿠키 통 바닥에 남은 마지막 쿠키의 눈으로 본 고양이의 습격",
 "dur": 15.2,
@@ -801,7 +871,7 @@
 {
 "id": "CL-P005",
 "s": "CL",
-"n": 57,
+"n": 62,
 "title": "IT'S JUST A BOWL. FLIP IT.",
 "desc": "뒤집으면 얼굴이 되는 채소 그릇, 아르침볼도의 1590년경 그림",
 "dur": 15.0,
@@ -815,7 +885,7 @@
 {
 "id": "CL-N005",
 "s": "CL",
-"n": 58,
+"n": 63,
 "title": "WHICH ROAD WINS?",
 "desc": "물리 예측 퀴즈 · 직선, 곡선, 급경사 중 가장 먼저 도착하는 길은? 가장 짧은 길이 가장 빠르지 않음",
 "dur": "15.4",
@@ -828,7 +898,7 @@
 {
 "id": "CL-N004",
 "s": "CL",
-"n": 59,
+"n": 64,
 "title": "WHICH WAY IS IT TURNING?",
 "desc": "오목한 얼굴 가면이 도는 방향을 반대로 보게 되는 착시. 젤리를 부어 안쪽이 파였다는 것을 보여 준다.",
 "dur": "16.0",
@@ -841,7 +911,7 @@
 {
 "id": "CL-N001",
 "s": "CL",
-"n": 60,
+"n": 65,
 "title": "WHO TURNS OFF THE FRIDGE LIGHT?",
 "desc": "터무니없는 상상 · 냉장고 불을 끄는 꼬마 설인이 케이크를 먹다가 문이 열리자 달걀 사이에 숨는다.",
 "dur": "14.5",
@@ -854,7 +924,7 @@
 {
 "id": "CL-N002",
 "s": "CL",
-"n": 61,
+"n": 66,
 "title": "WHY ALWAYS BUTTER DOWN?",
 "desc": "생활 속 원리 · 식탁에서 떨어진 토스트는 반 바퀴만 돌아 버터가 아래로 간다. 고양이가 식탁을 3m로 늘려 한 바퀴를 채운다.",
 "dur": "15.9",
@@ -867,7 +937,7 @@
 {
 "id": "CL-N003",
 "s": "CL",
-"n": 62,
+"n": 67,
 "title": "WHERE DO LOST SOCKS GO?",
 "desc": "생활 속 불편과 해결 · 세탁기에서 사라진 양말 한 짝은 문 고무 틈에 끼어 있는 경우가 많다. 세탁기를 반으로 잘라 들어가는 길을 보여 준다.",
 "dur": "15.8",
@@ -880,7 +950,7 @@
 {
 "id": "CL-A001",
 "s": "CL",
-"n": 63,
+"n": 68,
 "title": "NOBODY WANTED TO HELP HIM",
 "desc": "A 작은 동물 구조 · 비 맞는 아기 거미를 무당벌레가 돕고, 떨어지는 무당벌레를 거미가 거미줄을 타고 구함",
 "dur": "14.7",
@@ -893,7 +963,7 @@
 {
 "id": "CL-B002",
 "s": "CL",
-"n": 64,
+"n": 69,
 "title": "YOU TIE THEM WRONG",
 "desc": "B 생활 속 불편과 해결 · 신발끈이 자꾸 풀리는 이유: 첫 매듭 방향 하나만 바꾸면 리본이 똑바로 눕고 더 오래 버팀",
 "dur": "16.0",
@@ -906,7 +976,7 @@
 {
 "id": "CL-C002",
 "s": "CL",
-"n": 65,
+"n": 70,
 "title": "CLOSE ONE EYE",
 "desc": "C 착시 · 한쪽 눈을 감으면 권투 글러브가 화면 밖으로 나오는 듯 보임. 끝에 옆에서 비밀 공개",
 "dur": "14.6",
@@ -919,7 +989,7 @@
 {
 "id": "CL-G001",
 "s": "CL",
-"n": 66,
+"n": 71,
 "title": "BLACK SAUCE ON ICE CREAM?!",
 "desc": "G 괴상한 음식 조합 · 바닐라 아이스크림 위 까만 소스의 정체 맞히기: 간장 (우유·대두·밀 포함)",
 "dur": "14.4",
@@ -932,7 +1002,7 @@
 {
 "id": "CL-H002",
 "s": "CL",
-"n": 67,
+"n": 72,
 "title": "CAN IT SPOT A FAKE COIN?",
 "desc": "H 기계 작동 원리 · 자판기는 동전을 코일로 검사함. 겉은 같고 속이 다른 가짜를 걸러 냄",
 "dur": "15.9",
@@ -945,7 +1015,7 @@
 {
 "id": "CL-B001",
 "s": "CL",
-"n": 68,
+"n": 73,
 "title": "WHERE'S THE TAPE END?",
 "desc": "B 생활 속 불편과 해결 · 투명 테이프 끝 찾기: 끝에 종이 클립을 끼워 두고 한 번에 뜯어 상자를 봉함",
 "dur": "14.6",
@@ -958,7 +1028,7 @@
 {
 "id": "CL-C001",
 "s": "CL",
-"n": 69,
+"n": 74,
 "title": "WHERE IS THE BALL?",
 "desc": "C 관찰 퀴즈 · 컵 섞기: 섞는 도중 공이 옆 컵으로 넘어감. 정답은 하나, 슬로 리플레이로 확인",
 "dur": "15.5",
@@ -971,7 +1041,7 @@
 {
 "id": "CL-H001",
 "s": "CL",
-"n": 70,
+"n": 75,
 "title": "WHAT LOCKS A STITCH?",
 "desc": "H 기계 작동 원리 · 재봉틀 단면: 회전 훅이 윗실 고리를 북 둘레로 넘겨 밑실과 맞물리게 함",
 "dur": "15.2",
