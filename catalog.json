@@ -131,7 +131,7 @@
 "s": "CL",
 "n": 9,
 "title": "HOW DO CAMERAS FREEZE TIME?",
-"desc": "셔터 막 두 장이 좁은 틈을 만들며 지나간다. 필름의 각 부분이 아주 잠깐만 빛을 받아 움직임이 멈춰 찍힌다. 오래 열어 두면 번진다.",
+"desc": "셔터 막 두 장이 좁은 틈을 만들며 지나간다. 센서의 각 부분이 아주 잠깐만 빛을 받아 움직임이 멈춰 찍힌다. 오래 열어 두면 번진다.",
 "dur": "15.0",
 "fix": "자체 95점",
 "src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch13/CL-Y004.mp4",
