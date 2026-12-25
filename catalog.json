@@ -175,12 +175,12 @@
 "title": "WHY DOES IT SPIN TWICE?",
 "desc": "스탠드 믹서의 거품기가 스스로 돌면서 그릇 안도 함께 도는 유성 기어 원리",
 "dur": 14.0,
-"fix": "검수 후보 · 자체 89점",
+"fix": "검수 후보 · 자체 91점",
 "src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch37_opus/CL-K101.mp4",
 "poster": "v/CL-K101.webp",
 "w": "CL",
 "batch": "37_opus",
-"sha256": "aa65c39fe5436557b8ec194ce108e56567c34b94f722ea2ad9ace34e991d3cac"
+"sha256": "fce8b6dabf46d13bd87ca39aecdb8301560f3316b3ce39381faab809bcdf1420"
 },
 {
 "id": "CL-K102",
@@ -189,12 +189,12 @@
 "title": "WHY SPIN IT 3 TIMES?",
 "desc": "금고 다이얼을 여러 번 돌려 바퀴 3장의 홈을 맞추면 빗장이 풀리는 원리",
 "dur": 14.4,
-"fix": "검수 후보 · 자체 86점",
+"fix": "검수 후보 · 자체 90점",
 "src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch37_opus/CL-K102.mp4",
 "poster": "v/CL-K102.webp",
 "w": "CL",
 "batch": "37_opus",
-"sha256": "64a68e51cde2ef8bd54b1d2471db6641eb808b3499f9fa858ed4398dae6ba3d8"
+"sha256": "6551dd096086cf8f6f7e0702cf2e188dd03eb7b084def31a5c88f5f1e8de40cc"
 },
 {
 "id": "CL-K103",
@@ -203,12 +203,12 @@
 "title": "WHAT PRINTS LAST?",
 "desc": "굴러가는 도장 주사위가 마지막 칸에 찍을 그림 추론 (정답 C 하트)",
 "dur": 14.0,
-"fix": "검수 후보 · 자체 86점",
+"fix": "검수 후보 · 자체 90점",
 "src": "https://github.com/angerville/sfr-q7m3k9/releases/download/cl-batch37_opus/CL-K103.mp4",
 "poster": "v/CL-K103.webp",
 "w": "CL",
 "batch": "37_opus",
-"sha256": "7725d7ba2c532a762e9d4d918a27292e6807e6971aedc05cb081f2566c805d47"
+"sha256": "c6845f8a883117d519376dadd1dc5bf32e96c1020d74cf7c7a7867ce4a209aa6"
 },
 {
 "id": "CL-F001",
