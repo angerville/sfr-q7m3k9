@@ -30,6 +30,34 @@
 "sha256": "109e027a78cf0da9a4fb99fe4239c265e71a3bb0068d8750ea97b4df9ae344e5"
 },
 {
+"id": "ERA-E01-D",
+"s": "ERA",
+"n": 11,
+"title": "1987년 여름방학",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.8,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E01-D.mp4",
+"poster": "v/ERA-E01-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "a3f75d435d38eb7ad21a2dddd78354feb3a730389e58304ecf440f9e9806908a"
+},
+{
+"id": "ERA-E01-E",
+"s": "ERA",
+"n": 12,
+"title": "1987년 여름방학",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 20.23,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E01-E.mp4",
+"poster": "v/ERA-E01-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "b65fef8d2a59e3763adc46828694df45410090c1dc27c140a5980831926440bb"
+},
+{
 "id": "ERA-E02",
 "s": "ERA",
 "n": 20,
@@ -42,6 +70,34 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "94e2fef62e1f4d3053dbb9a8df4be67ebdd34612489e1930c434168cafc05977"
+},
+{
+"id": "ERA-E02-D",
+"s": "ERA",
+"n": 21,
+"title": "1998년 PC통신",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 13.5,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E02-D.mp4",
+"poster": "v/ERA-E02-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "a8d7fe5cb39441a0debf4c80cc6936266f16b9124e5c9c66bf07eec76cf520a8"
+},
+{
+"id": "ERA-E02-E",
+"s": "ERA",
+"n": 22,
+"title": "1998년 PC통신",
+"desc": "느린 회상 · 필름 저채도 · 흑백풍 말풍선 (기존 그림 재편집)",
+"dur": 23.17,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E02-E.mp4",
+"poster": "v/ERA-E02-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "f7929fa7273892022f57f74e352fdc1f6c883b21dd50d9305122d719318dec4e"
 },
 {
 "id": "ERA-E03",
@@ -58,6 +114,34 @@
 "sha256": "6adb35952f3d9ce57871da39dc48b9389fcd14bfc6c81effa4b17b70336a8554"
 },
 {
+"id": "ERA-E03-D",
+"s": "ERA",
+"n": 31,
+"title": "2004년 문방구",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 13.03,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E03-D.mp4",
+"poster": "v/ERA-E03-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "65298f5ad08031b170bf835a4abd1b917736058f46279e4a26a94a10e33c91eb"
+},
+{
+"id": "ERA-E03-E",
+"s": "ERA",
+"n": 32,
+"title": "2004년 문방구",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 22.37,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E03-E.mp4",
+"poster": "v/ERA-E03-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "dca30e7cf3540fd7dcb5d0c510bddeec51e616162352fdb4ae6be15f96fe902b"
+},
+{
 "id": "ERA-E04",
 "s": "ERA",
 "n": 40,
@@ -72,6 +156,34 @@
 "sha256": "81678635c82a496b16d751f2b469ea5e65a9965d22e3ac5ce13ab1051f5dd0ff"
 },
 {
+"id": "ERA-E04-D",
+"s": "ERA",
+"n": 41,
+"title": "2012년 카톡",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.67,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E04-D.mp4",
+"poster": "v/ERA-E04-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "8a8900e1aeda845d787ec99734a5dc9b19a923dfed7d610bb5580d35d377e9d5"
+},
+{
+"id": "ERA-E04-E",
+"s": "ERA",
+"n": 42,
+"title": "2012년 카톡",
+"desc": "느린 회상 · 파스텔 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 19.97,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E04-E.mp4",
+"poster": "v/ERA-E04-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "bb5d19c4bd924bd3a5d06cc29ca4b6bacedd09c6ae67fb4f999579ea983c8630"
+},
+{
 "id": "ERA-E05",
 "s": "ERA",
 "n": 50,
@@ -84,6 +196,34 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "ab98a42aad69a756e548a2c97e2bc371c2737ef8894ee75b0fb4a37d4801f24f"
+},
+{
+"id": "ERA-E05-D",
+"s": "ERA",
+"n": 51,
+"title": "엄마 목소리 반 전체 방송",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 12.23,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E05-D.mp4",
+"poster": "v/ERA-E05-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "8c476ec912b21ec43587028cf4451f8b9af01f0eb63988987577fb2e850acb8a"
+},
+{
+"id": "ERA-E05-E",
+"s": "ERA",
+"n": 52,
+"title": "엄마 목소리 반 전체 방송",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 20.97,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E05-E.mp4",
+"poster": "v/ERA-E05-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "fa2729089f0cd965151676f28fd2ce0b79376acf2d5b9d1fa4275f04912734d9"
 },
 {
 "id": "ERA-E06",
@@ -142,6 +282,34 @@
 "sha256": "a63d2ea823b7720d8af7aa0519e3614fb2a589a196a8958c7642e8cc7a54d953"
 },
 {
+"id": "ERA-E07-D",
+"s": "ERA",
+"n": 71,
+"title": "1995년 삐삐",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.37,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E07-D.mp4",
+"poster": "v/ERA-E07-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "b6001fb9dd2f59157a93e260a63a5f78bd77713c6baaffd1cd0e7d596dbe373b"
+},
+{
+"id": "ERA-E07-E",
+"s": "ERA",
+"n": 72,
+"title": "1995년 삐삐",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 19.43,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E07-E.mp4",
+"poster": "v/ERA-E07-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "4229076262d48fe23c07fe1a6fb60bb426e6ca1ba59d61a70c912a98decb2352"
+},
+{
 "id": "ERA-E08",
 "s": "ERA",
 "n": 80,
@@ -156,6 +324,34 @@
 "sha256": "540ec6d68a62607dd0431633eb6a63777b3a4f56994e588683cac6b2c5a02a46"
 },
 {
+"id": "ERA-E08-D",
+"s": "ERA",
+"n": 81,
+"title": "2001년 PC방",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.1,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E08-D.mp4",
+"poster": "v/ERA-E08-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "dc2f00de88dab4aef12801190af68fdd7459f18e547756ab5842aab741f79700"
+},
+{
+"id": "ERA-E08-E",
+"s": "ERA",
+"n": 82,
+"title": "2001년 PC방",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 19.43,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E08-E.mp4",
+"poster": "v/ERA-E08-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "b56d304c879ed0ddc3a94b7701e3b52d4e3b46bfe5ad05d4787c32db26ba2e5b"
+},
+{
 "id": "ERA-E09",
 "s": "ERA",
 "n": 90,
@@ -168,6 +364,34 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "bb1650c67addeac4674569097b7d21ee5f643e7f6b7253357443bf8386c801bf"
+},
+{
+"id": "ERA-E09-D",
+"s": "ERA",
+"n": 91,
+"title": "2012년 애니팡 하트",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.77,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E09-D.mp4",
+"poster": "v/ERA-E09-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "2e07d68c16d5a649a9d69e0575d261bb7f4d0f94c22a4185deaf5b5483e6ea49"
+},
+{
+"id": "ERA-E09-E",
+"s": "ERA",
+"n": 92,
+"title": "2012년 애니팡 하트",
+"desc": "느린 회상 · 파스텔 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 20.17,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E09-E.mp4",
+"poster": "v/ERA-E09-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "a30dd8cba559db10b7b432e822e573739af6d2b4c09b94d7fee1a856716b6c65"
 },
 {
 "id": "ERA-E10",
@@ -226,6 +450,34 @@
 "sha256": "3079b8dded72134313857f7ce67daa5cffc78df677a2e537eec8fb0d1ec28eb2"
 },
 {
+"id": "ERA-E11-D",
+"s": "ERA",
+"n": 111,
+"title": "1990년 라디오 녹음",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.23,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E11-D.mp4",
+"poster": "v/ERA-E11-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "5b4e8ec299b1b8f226c65c69b44e4e1a8c2d04ede4f599004cfcacca90970ad9"
+},
+{
+"id": "ERA-E11-E",
+"s": "ERA",
+"n": 112,
+"title": "1990년 라디오 녹음",
+"desc": "느린 회상 · 필름 저채도 · 흑백풍 말풍선 (기존 그림 재편집)",
+"dur": 19.7,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E11-E.mp4",
+"poster": "v/ERA-E11-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "932d86f8f8133c7231c763c47165afe661a333d3e7ae55aade375042967eb589"
+},
+{
 "id": "ERA-E12",
 "s": "ERA",
 "n": 120,
@@ -240,6 +492,34 @@
 "sha256": "7e361a7e003fec50994de15070c049f1caa013d016eea1882e651fccfab38814"
 },
 {
+"id": "ERA-E12-D",
+"s": "ERA",
+"n": 121,
+"title": "2001년 문자 고백",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 10.97,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E12-D.mp4",
+"poster": "v/ERA-E12-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "95067aef409f49d26010dc6369c5cb80852ade022fed03045a11d18436d6b84d"
+},
+{
+"id": "ERA-E12-E",
+"s": "ERA",
+"n": 122,
+"title": "2001년 문자 고백",
+"desc": "느린 회상 · 파스텔 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 18.77,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E12-E.mp4",
+"poster": "v/ERA-E12-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "dcac103a16be69fda754d04c5bdb22f78364b925e9793482625085aaa638276a"
+},
+{
 "id": "ERA-E13",
 "s": "ERA",
 "n": 130,
@@ -252,6 +532,34 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "b3d8c9d81a1be2bbbdbfa559a646a7891a365be655a378940238f3b8f93d5af9"
+},
+{
+"id": "ERA-E13-D",
+"s": "ERA",
+"n": 131,
+"title": "2006년 등굣길",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 11.03,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E13-D.mp4",
+"poster": "v/ERA-E13-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "c0dfcf0276c4280c19f0a1e6472b512d6ac9292bf0a1835c77b166bdd093d444"
+},
+{
+"id": "ERA-E13-E",
+"s": "ERA",
+"n": 132,
+"title": "2006년 등굣길",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 19.3,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E13-E.mp4",
+"poster": "v/ERA-E13-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "dca2c81fef5457863805bd37d6cdc0915d3d87c83e56f47e0458aa4b671291e0"
 },
 {
 "id": "ERA-E14",
@@ -308,6 +616,34 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "0d405fadb39ee0706f883da1b90e5e8b48d5fc7400bd57069aecf5a54812ad87"
+},
+{
+"id": "ERA-E15-D",
+"s": "ERA",
+"n": 151,
+"title": "2014년 학교에서 폰 걷던 날",
+"desc": "빠른 컷 · 강한 대비 · 노란 각진 말풍선 (기존 그림 재편집)",
+"dur": 10.77,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E15-D.mp4",
+"poster": "v/ERA-E15-D.webp",
+"w": "ERA",
+"batch": "era-D",
+"sha256": "cb15b1dae4ff3c76a10f6b2392622d54ea96fa921fc03510d064fbadda21e0e7"
+},
+{
+"id": "ERA-E15-E",
+"s": "ERA",
+"n": 152,
+"title": "2014년 학교에서 폰 걷던 날",
+"desc": "느린 회상 · 따뜻한 저채도 · 둥근 말풍선 (기존 그림 재편집)",
+"dur": 18.77,
+"fix": "검수용 · 무음",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E15-E.mp4",
+"poster": "v/ERA-E15-E.webp",
+"w": "ERA",
+"batch": "era-E",
+"sha256": "9aa07f815de4cba093268c91bba4a3662f953d799b3c0ca45d44fe1ead047a3f"
 },
 {
 "id": "CL-F008",
