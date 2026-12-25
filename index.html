@@ -43,7 +43,7 @@ main{max-width:1240px;margin:0 auto;padding:8px 20px 60px}
 .note{margin:18px 0 0;padding:12px 14px;background:#fff;border:1px solid #e3e5e8;border-radius:10px;font-size:14px;color:#4b5058}
 </style></head><body>
 <header><h1>추가 숏폼 통합 검수</h1>
-<p>전체 <b class="count" id="total">0</b>편 · 세션 A <b class="count" id="ca">0</b>편 · 세션 B <b class="count" id="cb">0</b>편 · CL 배치 <b class="count" id="cc">0</b>편 · 검수용 저용량본</p>
+<p>전체 <b class="count" id="total">0</b>편 · 세션 A <b class="count" id="ca">0</b>편 · 세션 B <b class="count" id="cb">0</b>편 · CL 배치 <b class="count" id="cc">0</b>편 · 시대공감 <b class="count" id="ce">0</b>편 · 검수용 저용량본</p>
 <p style="margin-top:10px"><a href="sources.md">세션 B 출처</a><a href="production_status.md">세션 B 제작 현황</a><a href="https://angerville.github.io/sf-review-a3c9135e/">세션 A 원래 페이지</a></p></header>
 <nav><div class="in" id="ser"></div><div class="in" id="who"></div></nav>
 <main id="main"></main>
@@ -58,7 +58,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 let ALL=[],fs="all",fw="all";
 function card(e){return `<article class="card" data-s="${e.s}" data-w="${e.w}" id="${e.w}-${e.id}">
 <div class="view" data-src="${esc(e.src)}">${e.poster?`<img src="${esc(e.poster)}" alt="" loading="lazy" decoding="async" width="540" height="960">`:""}<button class="play" type="button" aria-label="${esc(e.id)} 재생"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg></span></button></div>
-<div class="meta"><div class="row"><span class="id">${e.id}</span><span class="tag ${e.w=="A"?"":"b"}">${e.w=="CL"?"CL 배치":"세션 "+e.w}</span>${e.dur?`<span class="dur">${e.dur}초</span>`:""}${e.fix?`<span class="fix">${e.fix}</span>`:""}</div>
+<div class="meta"><div class="row"><span class="id">${e.id}</span><span class="tag ${e.w=="A"?"":"b"}">${e.w=="ERA"?"시대공감":e.w=="CL"?"CL 배치":"세션 "+e.w}</span>${e.dur?`<span class="dur">${e.dur}초</span>`:""}${e.fix?`<span class="fix">${e.fix}</span>`:""}</div>
 <h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p></div></article>`}
 function render(){stop();const m=document.getElementById("main");let h="";
  for(const s of Object.keys(SER)){if(fs!="all"&&fs!=s)continue;
@@ -70,8 +70,8 @@ function stop(){if(!cur)return;const v=cur.querySelector("video");if(v){v.pause(
 document.getElementById("main").addEventListener("click",ev=>{const b=ev.target.closest(".play");if(!b)return;stop();cur=b.parentNode;
  const v=document.createElement("video");v.preload="none";v.controls=true;v.playsInline=true;v.src=cur.dataset.src;cur.append(v);b.hidden=true;v.focus();v.play().catch(()=>{})});
 function tabs(){const ser=document.getElementById("ser"),who=document.getElementById("who");
- ser.innerHTML=`<button data-f="all" class="on">전체 주제</button>`+Object.keys(SER).map(s=>`<button data-f="${s}">${s=="CL"?"":s+" "}${SER[s]}</button>`).join("");
- who.innerHTML=`<button data-w="all" class="on">모두</button><button data-w="A">세션 A</button><button data-w="B">세션 B</button><button data-w="CL">CL 배치</button>`;
+ ser.innerHTML=`<button data-f="all" class="on">전체 주제</button>`+Object.keys(SER).map(s=>`<button data-f="${s}">${s=="CL"||s=="ERA"?"":s+" "}${SER[s]}</button>`).join("");
+ who.innerHTML=`<button data-w="all" class="on">모두</button><button data-w="A">세션 A</button><button data-w="B">세션 B</button><button data-w="CL">CL 배치</button><button data-w="ERA">시대공감</button>`;
  ser.onclick=e=>{const b=e.target.closest("button");if(!b)return;fs=b.dataset.f;ser.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b));render()};
  who.onclick=e=>{const b=e.target.closest("button");if(!b)return;fw=b.dataset.w;who.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b));render()}}
 let SER={};
@@ -80,6 +80,6 @@ const other=fetch(OTHER+"manifest.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)thr
  parseCSV(t).forEach(x=>{if(!/^[A-K]\d+$/.test(x.ID))return;ALL.push({id:x.ID,s:x.ID[0],n:+x.ID.slice(1),w:"A",title:x.english_title,desc:x.new_concept,dur:x.duration_s,src:OTHER_DL+x.ID+".mp4"})});
 }).catch(()=>{window.OTHER_FAIL=1});
 Promise.all([mine,other]).then(()=>{const n=w=>ALL.filter(e=>e.w==w).length;
- document.getElementById("total").textContent=ALL.length;document.getElementById("ca").textContent=n("A");document.getElementById("cb").textContent=n("B");document.getElementById("cc").textContent=n("CL");render()
+ document.getElementById("total").textContent=ALL.length;document.getElementById("ca").textContent=n("A");document.getElementById("cb").textContent=n("B");document.getElementById("cc").textContent=n("CL");document.getElementById("ce").textContent=n("ERA");render()
 }).catch(()=>{document.getElementById("main").innerHTML=`<p class="note">목록을 불러오지 못했습니다. 새로고침해 주세요.</p>`});
 </script></body></html>
