@@ -2298,6 +2298,20 @@
 "sha256": "4cc75ff7011f35d98fba698413e774aeab78761a3bc0122858cf4211d7708da6"
 },
 {
+"id": "ERA-E135",
+"s": "ERA",
+"n": 1350,
+"title": "2006년 친구 집",
+"desc": "32번 눌렀는데 냄비가 나왔다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.17,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E135.mp4",
+"poster": "v/ERA-E135.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "3e6077ad3d5c8e9c3924274838fda4dba8f69f99d19ea356969ffceb04886ed1"
+},
+{
 "id": "ERA-E136",
 "s": "ERA",
 "n": 1360,
