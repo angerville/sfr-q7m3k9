@@ -2074,6 +2074,20 @@
 "sha256": "50e527a11c0fc6c0203d442524f9b94d16fd7ae309f97b433d76e2991f7d30dc"
 },
 {
+"id": "ERA-E120",
+"s": "ERA",
+"n": 1200,
+"title": "1994년 구두수선집",
+"desc": "구두 굽 갈다가 진땀 뺐다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.63,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E120.mp4",
+"poster": "v/ERA-E120.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "fdf219a0fcf5717c66cd88f042808b71cde4eeb8ce322ae82211bcd9ad0f2334"
+},
+{
 "id": "CL-F054",
 "s": "CL",
 "n": 1,
