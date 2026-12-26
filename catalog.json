@@ -2298,6 +2298,20 @@
 "sha256": "4cc75ff7011f35d98fba698413e774aeab78761a3bc0122858cf4211d7708da6"
 },
 {
+"id": "ERA-E136",
+"s": "ERA",
+"n": 1360,
+"title": "1998년 통신판매",
+"desc": "전화 주문하다 딱 걸렸다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.8,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E136.mp4",
+"poster": "v/ERA-E136.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "05a7418dae84c90df885f773f83d1ea40c758ee47474182ecd84ab33c7ffd930"
+},
+{
 "id": "CL-F059",
 "s": "CL",
 "n": 1,
