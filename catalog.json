@@ -2102,6 +2102,20 @@
 "sha256": "fdf219a0fcf5717c66cd88f042808b71cde4eeb8ce322ae82211bcd9ad0f2334"
 },
 {
+"id": "ERA-E121",
+"s": "ERA",
+"n": 1210,
+"title": "2014년 회사 공용 프린터",
+"desc": "내 건 한 장인데… · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 14.8,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E121.mp4",
+"poster": "v/ERA-E121.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "63b14b15a234ea3f6eed45bc984162b4f466b55c5a055fd8b609190e7d7df4e2"
+},
+{
 "id": "CL-F054",
 "s": "CL",
 "n": 1,
