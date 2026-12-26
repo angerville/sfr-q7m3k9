@@ -2382,6 +2382,34 @@
 "sha256": "70f08431106741d3293e6caf0360909e6c3e59fa2412faa36718916c4bb0bdeb"
 },
 {
+"id": "ERA-E140",
+"s": "ERA",
+"n": 1400,
+"title": "1994년 국민학교",
+"desc": "지우개 털던 주번의 최후 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.9,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E140.mp4",
+"poster": "v/ERA-E140.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "41bbd97ff2966159c70b5c5bd4d8ff81f605e4783d6566367e63b26b81f15163"
+},
+{
+"id": "ERA-E141",
+"s": "ERA",
+"n": 1410,
+"title": "2012년 첫 그룹콜",
+"desc": "여보세요만 2분째…! · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.9,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E141.mp4",
+"poster": "v/ERA-E141.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "844dc48bde897561edc5450a4dab20d08a97352ab4d1bfe9c1d767e6d76585cf"
+},
+{
 "id": "CL-F059",
 "s": "CL",
 "n": 1,
