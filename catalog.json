@@ -1458,6 +1458,48 @@
 "sha256": "3b7047f63dbe6fdcc30832afddb5fae0984f0fac7f6392fa43fc372ecd8351d8"
 },
 {
+"id": "ERA-E76",
+"s": "ERA",
+"n": 760,
+"title": "1998년 붕어빵",
+"desc": "엄마 몫 붕어빵의 마지막 꼬리 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 14.03,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E76.mp4",
+"poster": "v/ERA-E76.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "57df8ffee885b18735d1240878e79b57e5b875d7347c81e79bd2147cbdde0936"
+},
+{
+"id": "ERA-E77",
+"s": "ERA",
+"n": 770,
+"title": "2002년 컴퓨터실 디스켓",
+"desc": "사진 넣는 숙제를 디스켓에 저장하다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 14.73,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E77.mp4",
+"poster": "v/ERA-E77.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "0912d1a187259fd84bfceafb491ac0f6f79aa09f25bd2fa6a981837f4a49770e"
+},
+{
+"id": "ERA-E78",
+"s": "ERA",
+"n": 780,
+"title": "2011년 버스 도착정보 앱",
+"desc": "버스 3분 남아서 붕어빵 샀다가 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.03,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E78.mp4",
+"poster": "v/ERA-E78.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "f2c682b810a779398179451214a71812a3e4cefa52d5c0fdb0e8252ba3d10d3b"
+},
+{
 "id": "CL-F034",
 "s": "CL",
 "n": 1,
