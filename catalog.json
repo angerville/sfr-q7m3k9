@@ -2298,6 +2298,20 @@
 "sha256": "4cc75ff7011f35d98fba698413e774aeab78761a3bc0122858cf4211d7708da6"
 },
 {
+"id": "ERA-E134",
+"s": "ERA",
+"n": 1340,
+"title": "2009년 배달치킨",
+"desc": "이 뼈통 기억나? · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 13.83,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E134.mp4",
+"poster": "v/ERA-E134.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "6ca8e7749db9f2e67f1de817f4b82b3f2e6ecbfadbfe8e59b54ad864ea5b7fa7"
+},
+{
 "id": "ERA-E135",
 "s": "ERA",
 "n": 1350,
@@ -2352,6 +2366,20 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "cb1f990908ef15085a450c7977ccf05a843dc66633d0c5396c9a50a240989e58"
+},
+{
+"id": "ERA-E139",
+"s": "ERA",
+"n": 1390,
+"title": "1996년 겨울",
+"desc": "군고구마가 손난로였다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.97,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E139.mp4",
+"poster": "v/ERA-E139.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "70f08431106741d3293e6caf0360909e6c3e59fa2412faa36718916c4bb0bdeb"
 },
 {
 "id": "CL-F059",
