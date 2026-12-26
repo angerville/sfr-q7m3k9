@@ -2116,6 +2116,20 @@
 "sha256": "63b14b15a234ea3f6eed45bc984162b4f466b55c5a055fd8b609190e7d7df4e2"
 },
 {
+"id": "ERA-E123",
+"s": "ERA",
+"n": 1230,
+"title": "1993년 주유소",
+"desc": "기름보다 도장이 중요했다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 17.4,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E123.mp4",
+"poster": "v/ERA-E123.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "806d7a8cd4903c662938e4d16832f274c693f980ea94e1facc976267059e5efd"
+},
+{
 "id": "CL-F054",
 "s": "CL",
 "n": 1,
