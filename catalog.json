@@ -2046,6 +2046,20 @@
 "sha256": "c0f1e89fa090b99e306aa8dd278832ff235791442570b81f8ff8252055956116"
 },
 {
+"id": "ERA-E116",
+"s": "ERA",
+"n": 1160,
+"title": "1997년 12월 비밀일기",
+"desc": "열쇠가 없다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.6,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E116.mp4",
+"poster": "v/ERA-E116.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "84545eac200c6d684c2c488ffc7d2bb8b5c2cfc53325d234626f5d4cfbfd5f64"
+},
+{
 "id": "ERA-E117",
 "s": "ERA",
 "n": 1170,
