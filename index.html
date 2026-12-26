@@ -1,85 +1,31 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>추가 숏폼 통합 검수</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Pretendard,-apple-system,sans-serif;background:#f4f5f7;color:#1d1f23;word-break:keep-all}
-header{padding:28px 20px 8px;max-width:1240px;margin:0 auto}
-header h1{margin:0 0 6px;font-size:24px}
-header p{margin:0;color:#6b7078;font-size:14px}
-header a{color:#d9480f;text-decoration:none;font-weight:600;margin-right:14px}
-.count{font-variant-numeric:tabular-nums}
-nav{position:sticky;top:0;z-index:5;background:#f4f5f7ee;backdrop-filter:blur(6px);border-bottom:1px solid #e3e5e8}
-nav .in{max-width:1240px;margin:0 auto;padding:8px 20px;display:flex;gap:6px;overflow-x:auto}
-nav .in+.in{padding-top:0}
-nav button{font:inherit;font-size:14px;padding:7px 13px;border-radius:999px;border:1px solid #d6d9de;background:#fff;color:#1d1f23;cursor:pointer;white-space:nowrap;user-select:none}
-nav button.on{background:#d9480f;border-color:#d9480f;color:#fff}
-button:focus{outline:none} button:focus-visible{outline:2px solid #d9480f;outline-offset:2px}
-main{max-width:1240px;margin:0 auto;padding:8px 20px 60px}
-.series h2{display:flex;align-items:baseline;gap:10px;font-size:19px;margin:30px 0 14px}
-.series h2 span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:#d9480f;color:#fff;font-size:16px}
-.series h2 small{color:#8a8f97;font-weight:500;font-size:14px;font-variant-numeric:tabular-nums}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #e3e5e8;border-radius:12px;overflow:hidden}
-.view{position:relative;aspect-ratio:9/16;background:#23262b}
-.view img,.view video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
-.view video{background:#111}
-.play{position:absolute;inset:0;width:100%;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.play span{width:56px;height:56px;border-radius:50%;background:#1d1f23b8;display:grid;place-items:center}
-.play svg{width:22px;height:22px;fill:#fff;margin-left:3px}
-.play[hidden]{display:none}
-.play:focus-visible{outline-offset:-3px}
-.meta{padding:10px 12px 14px}
-.row{display:flex;align-items:center;gap:8px;font-size:13px;color:#6b7078;flex-wrap:wrap}
-.id{font-weight:700;color:#1d1f23;font-size:15px}
-.dur{font-variant-numeric:tabular-nums}
-.tag{font-size:12px;border-radius:6px;padding:1px 6px;white-space:nowrap;border:1px solid #d6d9de;color:#4b5058}
-.tag.b{border-color:#f0c2ad;color:#d9480f}
-.fix{font-size:12px;color:#d9480f;white-space:nowrap}
-.meta h3{margin:6px 0 4px;font-size:14px;line-height:1.35}
-.meta p{margin:0;font-size:13px;line-height:1.45;color:#4b5058}
-.note{margin:18px 0 0;padding:12px 14px;background:#fff;border:1px solid #e3e5e8;border-radius:10px;font-size:14px;color:#4b5058}
-</style></head><body>
-<header><h1>추가 숏폼 통합 검수</h1>
-<p>전체 <b class="count" id="total">0</b>편 · 세션 A <b class="count" id="ca">0</b>편 · 세션 B <b class="count" id="cb">0</b>편 · CL 배치 <b class="count" id="cc">0</b>편 · 시대공감 <b class="count" id="ce">0</b>편 · 검수용 저용량본</p>
-<p style="margin-top:10px"><a href="sources.md">세션 B 출처</a><a href="production_status.md">세션 B 제작 현황</a><a href="https://angerville.github.io/sf-review-a3c9135e/">세션 A 원래 페이지</a></p></header>
-<nav><div class="in" id="ser"></div><div class="in" id="who"></div></nav>
-<main id="main"></main>
-<script>
-const OTHER="/sf-review-a3c9135e/", OTHER_DL="https://github.com/angerville/sf-review-a3c9135e/releases/download/v1/";
-function parseCSV(t){const rows=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];
- if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
- else if(c=='"')q=true;else if(c==','){row.push(f);f=""}else if(c=='\n'){row.push(f);rows.push(row);row=[];f=""}else if(c!='\r')f+=c}
- if(f||row.length){row.push(f);rows.push(row)}const h=rows.shift().map(x=>x.replace(/^\ufeff/,''));
- return rows.filter(r=>r.length>1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]||""])))}
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let ALL=[],fs="all",fw="all";
-function card(e){return `<article class="card" data-s="${e.s}" data-w="${e.w}" id="${e.w}-${e.id}">
-<div class="view" data-src="${esc(e.src)}">${e.poster?`<img src="${esc(e.poster)}" alt="" loading="lazy" decoding="async" width="540" height="960">`:""}<button class="play" type="button" aria-label="${esc(e.id)} 재생"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg></span></button></div>
-<div class="meta"><div class="row"><span class="id">${e.id}</span><span class="tag ${e.w=="A"?"":"b"}">${e.w=="ERA"?"시대공감":e.w=="ERA"?"시대공감":e.w=="CL"?"CL 배치":"세션 "+e.w}</span>${e.dur?`<span class="dur">${e.dur}초</span>`:""}${e.fix?`<span class="fix">${e.fix}</span>`:""}</div>
-<h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p></div></article>`}
-function render(){stop();const m=document.getElementById("main");let h="";
- for(const s of Object.keys(SER)){if(fs!="all"&&fs!=s)continue;
-  const list=ALL.filter(e=>e.s==s&&(fw=="all"||e.w==fw)).sort((a,b)=>a.n-b.n||a.w.localeCompare(b.w));if(!list.length)continue;
-  h+=`<section class="series"><h2><span>${s}</span>${SER[s]}<small>${list.length}편</small></h2><div class="grid">${list.map(card).join("")}</div></section>`}
- m.innerHTML=h+(window.OTHER_FAIL?`<p class="note">세션 A 목록을 불러오지 못했습니다. 새로고침해 주세요.</p>`:"");}
-let cur=null;
-function stop(){if(!cur)return;const v=cur.querySelector("video");if(v){v.pause();v.removeAttribute("src");v.load();v.remove()}cur.querySelector(".play").hidden=false;cur=null}
-document.getElementById("main").addEventListener("click",ev=>{const b=ev.target.closest(".play");if(!b)return;stop();cur=b.parentNode;
- const v=document.createElement("video");v.preload="none";v.controls=true;v.playsInline=true;v.src=cur.dataset.src;cur.append(v);b.hidden=true;v.focus();v.play().catch(()=>{})});
-function tabs(){const ser=document.getElementById("ser"),who=document.getElementById("who");
- ser.innerHTML=`<button data-f="all" class="on">전체 주제</button>`+Object.keys(SER).map(s=>`<button data-f="${s}">${s=="CL"||s=="ERA"?"":s+" "}${SER[s]}</button>`).join("");
- who.innerHTML=`<button data-w="all" class="on">모두</button><button data-w="A">세션 A</button><button data-w="B">세션 B</button><button data-w="CL">CL 배치</button><button data-w="ERA">시대공감</button>`;
- ser.onclick=e=>{const b=e.target.closest("button");if(!b)return;fs=b.dataset.f;ser.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b));render()};
- who.onclick=e=>{const b=e.target.closest("button");if(!b)return;fw=b.dataset.w;who.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b));render()}}
-let SER={};
-const mine=fetch("catalog.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{SER=c.series;ALL.push(...c.items);tabs()});
-const other=fetch(OTHER+"manifest.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
- parseCSV(t).forEach(x=>{if(!/^[A-K]\d+$/.test(x.ID))return;ALL.push({id:x.ID,s:x.ID[0],n:+x.ID.slice(1),w:"A",title:x.english_title,desc:x.new_concept,dur:x.duration_s,src:OTHER_DL+x.ID+".mp4"})});
-}).catch(()=>{window.OTHER_FAIL=1});
-Promise.all([mine,other]).then(()=>{const n=w=>ALL.filter(e=>e.w==w).length;
- document.getElementById("total").textContent=ALL.length;document.getElementById("ca").textContent=n("A");document.getElementById("cb").textContent=n("B");document.getElementById("cc").textContent=n("CL");document.getElementById("ce").textContent=n("ERA");render()
-}).catch(()=>{document.getElementById("main").innerHTML=`<p class="note">목록을 불러오지 못했습니다. 새로고침해 주세요.</p>`});
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>숏폼 통합 검수실</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;background:#f6f7f9;color:#222831;word-break:keep-all}header,main,.control{max-width:1320px;margin:auto;padding:18px 20px}header h1{margin:0 0 6px;font-size:28px;letter-spacing:-.04em}header p{margin:4px 0;color:#626b77;font-size:14px}header a{color:#a03d16;margin-right:12px;text-decoration:none}header .summary{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 7px}.summary b{border:1px solid #e0e4e9;background:#fff;padding:8px 12px;border-radius:9px;color:#172131}.summary b strong{font-size:20px;font-variant-numeric:tabular-nums}.summary b small{font-size:12px;color:#69727c;margin-left:5px}
+nav{position:sticky;top:0;z-index:5;background:#f6f7f9f5;backdrop-filter:blur(8px);border-bottom:1px solid #dfe4ea}nav .control{padding:8px 20px;display:grid;gap:8px}nav .bar{display:flex;gap:6px;overflow:auto;scrollbar-width:thin}nav button,select,input{font:inherit;background:white;color:#27323c;border:1px solid #d5dce3;border-radius:8px;padding:7px 11px;min-height:38px}nav button{white-space:nowrap;cursor:pointer}nav button.on{background:#be4d26;color:white;border-color:#be4d26;font-weight:700}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #be4d26;outline-offset:1px}.filter{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.filter label{font-size:12px;color:#5b6674;display:flex;align-items:center;gap:5px}.filter input{flex:1;min-width:130px;max-width:420px}.era-filter{padding:8px;background:#fff4ed;border:1px solid #f1d3c3;border-radius:10px}.era-filter[hidden]{display:none}#found{font-weight:700;color:#414d59;font-size:13px}.reset{margin-left:auto}
+main{padding-top:8px;padding-bottom:64px}.series{margin-top:22px}.series h2{margin:0 0 12px;font-size:19px;display:flex;align-items:baseline;gap:8px}.series h2 small{color:#78828d;font-size:13px;font-weight:500}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:13px}.card{background:#fff;border:1px solid #dfe4e9;border-radius:12px;overflow:hidden;min-width:0}.view{position:relative;aspect-ratio:9/16;background:#26313b}.view img,.view video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}.view video{background:#111}.placeholder{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#cfd6dd;background:linear-gradient(140deg,#273747,#3a4553);padding:20px;font-weight:700}.placeholder span{opacity:.8;font-size:16px;overflow-wrap:anywhere}.play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:center}.play span{width:48px;height:48px;border-radius:50%;background:#17202bd0;color:white;display:grid;place-items:center;font-size:23px}.play[hidden]{display:none}.meta{padding:10px 10px 13px}.row{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12px;color:#687384}.id{font-size:13px;font-weight:800;color:#202830}.tag{border-radius:5px;padding:2px 5px;background:#eef2f6;color:#3d4858;font-size:11px}.tag.dot{background:#e7edf9;color:#2b4e90}.tag.claude{background:#f5e8dc;color:#8a4624}.tag.era{background:#fff1d6;color:#8a5b16}.tag.edit{background:#f1edf8;color:#5c477d}.meta h3{font-size:14px;line-height:1.35;margin:7px 0 4px;overflow-wrap:anywhere}.meta p{font-size:12px;color:#596572;margin:0;overflow-wrap:anywhere}.fix{display:block;color:#8b5638;font-size:11px;margin-top:5px;overflow-wrap:anywhere}.note{background:#fff;border:1px solid #dfe3e8;border-radius:10px;padding:14px;margin:12px 0;color:#687486}.muted{color:#77838e;font-size:12px}
+@media(max-width:600px){header,main{padding-left:12px;padding-right:12px}nav .control{padding:7px 12px;gap:6px}header h1{font-size:23px}.summary b{padding:6px 8px}.summary b strong{font-size:17px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.filter label{display:block}.filter select{padding:5px 6px;min-height:34px;font-size:12px;max-width:155px}.filter input{min-height:34px}.series h2{font-size:16px}.meta{padding:8px}.tag{font-size:10px}.meta h3{font-size:13px}.view .placeholder{font-size:12px}}
+</style></head><body><header><h1>숏폼 통합 검수실</h1><p>닷츠·클로드 제작본 한 곳에서 비교 · 시대공감은 제작 종료, 기존 영상만 분류</p><div class="summary" id="summary"></div><p><a href="https://angerville.github.io/sf-review-a3c9135e/">세션 A 원본 페이지</a><a href="sources.md">제작 출처</a><a href="production_status.md">제작 현황</a></p></header>
+<nav><div class="control"><div class="bar" id="origin"></div><div class="bar" id="topic"></div><div class="filter"><input id="search" type="search" placeholder="제목·내용·영상 ID 검색" aria-label="영상 검색"><label>길이 <select id="length"><option value="all">전체</option><option value="short">14초 미만</option><option value="medium">14–18초</option><option value="long">18초 초과</option></select></label><span id="found" aria-live="polite"></span></div><div class="filter era-filter" id="eraControls" hidden><label>그림체 <select id="art"></select></label><label>편집 <select id="edit"></select></label><label>정렬 <select id="group"><option value="art">그림체별</option><option value="edit">편집별</option><option value="episode">회차별</option></select></label></div></div></nav><main id="main"><div class="note">검수 목록 불러오는 중…</div></main>
+<script>
+const ART_GROUPS={"warm":[1,2,6,11,16,17,25,35,38,41,43,48,52,56,58,61,63,66,68,71,72,74,79,82,83,85,86,90,92,97,99,102,104,105,107,109,112,113,117,119,120,125,130,131,139,140,142,147,148],"print":[22,24,26,31,36,46,51,53,73,77,80,89,93,98,103,108,114,123,137,143],"anime":[4,7,9,12,14,23,27,37,40,49,75,81,88,100,106,111,126,138],"modern":[5,10,13,15,20,30,34,45,50,55,60,64,65,69,121,122,129,132,146],"gag":[3,8,18,19,21,33,39,44,76,78,84,87,94,95,96,101,110,115,116,124,127,128,133,134,135,136,144,145],"collage":[28,29,32,62,91],"mono":[42,47,57,67],"pop":[54,59,70,118,141]};
+const ART_LABELS={warm:"복고 수채·과슈/손그림",print:"복고 인쇄·펜화",anime:"순정·감성 애니",modern:"현대 컬러 웹툰",gag:"명랑·과장 개그",collage:"콜라주·그림책",mono:"흑백·한정색",pop:"팝아트·픽셀"};
+const EDIT_LABELS={base:"기본 모션웹툰",fast:"빠른 컷·고대비",slow:"느린 회상·저채도"};
+const artByEpisode=new Map(Object.entries(ART_GROUPS).flatMap(([k,ids])=>ids.map(n=>[n,k])));
+const OTHER="/sf-review-a3c9135e/",OTHER_DL="https://github.com/angerville/sf-review-a3c9135e/releases/download/v1/";
+function parseCSV(t){const rows=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){row.push(f);f=""}else if(c==='\n'){row.push(f);rows.push(row);row=[];f=""}else if(c!=='\r')f+=c}if(f||row.length){row.push(f);rows.push(row)}const h=rows.shift().map(x=>x.replace(/^\ufeff/,''));return rows.filter(r=>r.length>1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]||""])))}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const el=id=>document.getElementById(id), q=new URLSearchParams(location.search);let ALL=[],SER={},cur=null,origin=q.get("source")||"all",topic=q.get("view")==="era"?"ERA":"all",art="all",edit="all",len="all",group="art",search="";
+function enrich(e){e.origin=(e.s==="ERA"||e.w==="A"||e.w==="B"||String(e.batch||"").includes("dot_astra"))?"dot":"claude";if(e.s==="ERA"){const n=Number(e.id.match(/ERA-E(\d+)/)?.[1]);e.art=artByEpisode.get(n)||"unknown";e.edit=e.batch==="era-D"?"fast":e.batch==="era-E"?"slow":"base";}return e}
+function aItems(t){return parseCSV(t).filter(x=>/^[A-K]\d+$/.test(x.ID)).map(x=>({id:x.ID,s:x.ID[0],n:+x.ID.slice(1),w:"A",title:x.english_title,desc:x.new_concept,dur:x.duration_s,src:OTHER_DL+x.ID+".mp4"}))}
+function count(a,p){return a.filter(p).length}
+function updateSummary(){const n=k=>count(ALL,e=>e.origin===k);el("summary").innerHTML=`<b><strong>${ALL.length}</strong><small>전체</small></b><b><strong>${n("dot")}</strong><small>닷츠</small></b><b><strong>${n("claude")}</strong><small>클로드</small></b><b><strong>${count(ALL,e=>e.s==="ERA")}</strong><small>시대공감</small></b>`}
+function tabs(){const origins=[["all","전체"],["dot","닷츠"],["claude","클로드"]];el("origin").innerHTML=origins.map(([k,v])=>`<button data-origin="${k}" class="${k===origin?"on":""}">${v} · ${count(ALL,e=>k==="all"||e.origin===k)}</button>`).join("");const topics=[["all","전체 주제"],["ERA","시대공감"],["CL","추가 숏폼"],...Object.entries(SER).filter(([k])=>!["ERA","CL"].includes(k))];el("topic").innerHTML=topics.map(([k,v])=>`<button data-topic="${k}" class="${k===topic?"on":""}">${esc(v)} · ${count(ALL,e=>(origin==="all"||e.origin===origin)&&(k==="all"||e.s===k))}</button>`).join("");el("origin").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;origin=b.dataset.origin;if(origin==="claude"&&topic==="ERA")topic="all";tabs();render()};el("topic").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;topic=b.dataset.topic;if(topic==="ERA"&&origin==="claude")origin="all";art=edit="all";el("art").value=el("edit").value="all";tabs();render()};const era=ALL.filter(e=>e.s==="ERA");el("art").innerHTML='<option value="all">전체 그림체</option>'+Object.entries(ART_LABELS).map(([k,v])=>`<option value="${k}">${v} (${count(era,e=>e.art===k)})</option>`).join("");el("art").value=art;el("edit").innerHTML='<option value="all">전체 편집</option>'+Object.entries(EDIT_LABELS).map(([k,v])=>`<option value="${k}">${v} (${count(era,e=>e.edit===k)})</option>`).join("");el("edit").value=edit}
+function card(e){const originLabel=e.origin==="dot"?"닷츠":"클로드", style=e.s==="ERA"?`<span class="tag era">${esc(ART_LABELS[e.art]||"미분류")}</span><span class="tag edit">${esc(EDIT_LABELS[e.edit])}</span>`:"";return `<article class="card" data-origin="${esc(e.origin)}" data-art="${esc(e.art||"")}" id="${esc(e.w+"-"+e.id)}"><div class="view" data-src="${esc(e.src)}">${e.poster?`<img src="${esc(e.poster)}" alt="" loading="lazy" decoding="async" width="400" height="711">`:`<div class="placeholder"><span>${esc(e.id)}<br>${esc(e.title)}</span></div>`}<button class="play" type="button" aria-label="${esc(e.id)} 재생"><span>▶</span></button></div><div class="meta"><div class="row"><span class="id">${esc(e.id)}</span><span class="tag ${esc(e.origin)}">${originLabel}</span>${e.dur?`<span>${esc(e.dur)}초</span>`:""}${style}${e.s==="CL"&&e.batch?`<span class="tag">배치 ${esc(e.batch)}</span>`:""}</div><h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p>${e.fix?`<span class="fix">${esc(e.fix)}</span>`:""}</div></article>`}
+function stop(){if(!cur)return;const v=cur.querySelector("video");if(v){v.pause();v.removeAttribute("src");v.load();v.remove()}const b=cur.querySelector(".play");if(b)b.hidden=false;cur=null}
+function render(){stop();el("eraControls").hidden=topic!=="ERA";let list=ALL.filter(e=>(origin==="all"||e.origin===origin)&&(topic==="all"||e.s===topic));if(topic==="ERA")list=list.filter(e=>(art==="all"||e.art===art)&&(edit==="all"||e.edit===edit));if(len!=="all")list=list.filter(e=>len==="short"?Number(e.dur)<14:len==="medium"?Number(e.dur)>=14&&Number(e.dur)<=18:Number(e.dur)>18);if(search)list=list.filter(e=>[e.id,e.title,e.desc,e.batch,ART_LABELS[e.art],EDIT_LABELS[e.edit]].some(v=>String(v||"").toLowerCase().includes(search)));el("found").textContent=list.length+"편";let chunks=[];const section=(name,items)=>{if(items.length)chunks.push(`<section class="series"><h2>${esc(name)}<small>${items.length}편</small></h2><div class="grid">${items.sort((a,b)=>a.n-b.n||a.w.localeCompare(b.w)).map(card).join("")}</div></section>`)};if(topic==="ERA"&&group!=="episode"){const labels=group==="edit"?EDIT_LABELS:ART_LABELS;Object.entries(labels).forEach(([k,v])=>section(v,list.filter(e=>e[group]===k)));section("미분류",list.filter(e=>!labels[e[group]]))}else{Object.keys(SER).forEach(k=>section(k==="ERA"?"시대공감":k==="CL"?"추가 숏폼":SER[k],list.filter(e=>e.s===k)));}el("main").innerHTML=chunks.join("")||'<div class="note">조건에 맞는 영상이 없습니다.</div>'}
+el("main").addEventListener("click",ev=>{const b=ev.target.closest(".play");if(!b)return;stop();cur=b.parentNode;const v=document.createElement("video");v.preload="none";v.controls=true;v.playsInline=true;v.src=cur.dataset.src;cur.append(v);b.hidden=true;v.focus();v.play().catch(()=>{})});
+el("search").oninput=e=>{search=e.target.value.trim().toLowerCase();render()};el("length").onchange=e=>{len=e.target.value;render()};el("art").onchange=e=>{art=e.target.value;render()};el("edit").onchange=e=>{edit=e.target.value;render()};el("group").onchange=e=>{group=e.target.value;render()};
+const json=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});const sessionA=fetch(OTHER+"manifest.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.text()}).then(aItems).catch(()=>json("session-a.json"));
+Promise.all([json("catalog.json"),sessionA.catch(()=>[])]).then(([c,a])=>{SER=c.series;ALL=[...c.items,...a].map(enrich);window.reviewData=ALL;window.reviewCounts={all:ALL.length,dot:count(ALL,e=>e.origin==="dot"),claude:count(ALL,e=>e.origin==="claude"),era:count(ALL,e=>e.s==="ERA")};updateSummary();tabs();render();if(a.length===0)el("main").insertAdjacentHTML("beforeend",'<p class="note">세션 A 목록을 불러오지 못했습니다.</p>')}).catch(()=>el("main").innerHTML='<div class="note">목록을 불러오지 못했습니다. 새로고침해 주세요.</div>');
 </script></body></html>
