@@ -2410,6 +2410,34 @@
 "sha256": "844dc48bde897561edc5450a4dab20d08a97352ab4d1bfe9c1d767e6d76585cf"
 },
 {
+"id": "ERA-E143",
+"s": "ERA",
+"n": 1430,
+"title": "2006년 문방구",
+"desc": "슬러시 반반 먹고 걸렸다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.2,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E143.mp4",
+"poster": "v/ERA-E143.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "fc98b299a1e215566d3e8b7ce9149062c21c85ab92dcb5d183bb0e610890910d"
+},
+{
+"id": "ERA-E145",
+"s": "ERA",
+"n": 1450,
+"title": "2006년 체육시간",
+"desc": "내 발이 갑자기 작아졌다?! · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.7,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E145.mp4",
+"poster": "v/ERA-E145.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "087ffebbfae2698da4de9c53fd1b8b6f91a18922fc229814e826a787b11fbbea"
+},
+{
 "id": "CL-F059",
 "s": "CL",
 "n": 1,
