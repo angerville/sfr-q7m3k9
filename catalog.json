@@ -2116,6 +2116,20 @@
 "sha256": "63b14b15a234ea3f6eed45bc984162b4f466b55c5a055fd8b609190e7d7df4e2"
 },
 {
+"id": "ERA-E122",
+"s": "ERA",
+"n": 1220,
+"title": "2008년 코팅기",
+"desc": "딱 한 장만 코팅해 줘! · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 13.77,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E122.mp4",
+"poster": "v/ERA-E122.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "bea0f1066e4c1288e4ba93fd7b60daa13d09de2c8c28384de0afb0fbda0edfb2"
+},
+{
 "id": "ERA-E123",
 "s": "ERA",
 "n": 1230,
@@ -2130,6 +2144,20 @@
 "sha256": "806d7a8cd4903c662938e4d16832f274c693f980ea94e1facc976267059e5efd"
 },
 {
+"id": "ERA-E124",
+"s": "ERA",
+"n": 1240,
+"title": "1997년 아침",
+"desc": "알람 맞춘 사람만 안 일어남 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.1,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E124.mp4",
+"poster": "v/ERA-E124.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "e289b74bac402834d342e7b33235ce91e9480069170942785ac944167472e6db"
+},
+{
 "id": "ERA-E125",
 "s": "ERA",
 "n": 1250,
@@ -2142,6 +2170,20 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "4a18ac208dde540c6f86044da873c60e5d4c8899f8158479646c97cae10e2990"
+},
+{
+"id": "ERA-E126",
+"s": "ERA",
+"n": 1260,
+"title": "1998년 증명사진",
+"desc": "찍고 나면 결과는 내일 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.9,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E126.mp4",
+"poster": "v/ERA-E126.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "b9d4035e7902baf1a80514b68a4636e8c311c93bd021465a4a9de1e3327b3156"
 },
 {
 "id": "CL-F054",
