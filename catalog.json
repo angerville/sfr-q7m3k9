@@ -2312,6 +2312,34 @@
 "sha256": "05a7418dae84c90df885f773f83d1ea40c758ee47474182ecd84ab33c7ffd930"
 },
 {
+"id": "ERA-E137",
+"s": "ERA",
+"n": 1370,
+"title": "2008년 인터넷 택배 조회",
+"desc": "F5만 100번 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 17.37,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E137.mp4",
+"poster": "v/ERA-E137.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "ce0ebf32eb31bb26cebd0c3998c044d0df184e56a1f05069c35544e8704c205f"
+},
+{
+"id": "ERA-E138",
+"s": "ERA",
+"n": 1380,
+"title": "2006년 버디버디",
+"desc": "상메에 하트 하나 넣었더니 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 17.34,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E138.mp4",
+"poster": "v/ERA-E138.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "cb1f990908ef15085a450c7977ccf05a843dc66633d0c5396c9a50a240989e58"
+},
+{
 "id": "CL-F059",
 "s": "CL",
 "n": 1,
