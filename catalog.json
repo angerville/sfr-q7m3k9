@@ -2200,6 +2200,20 @@
 "sha256": "bd2a44e24314c7a34052390567409f5dd97e4f9c046badac8c3bde446b44621e"
 },
 {
+"id": "ERA-E130",
+"s": "ERA",
+"n": 1300,
+"title": "1997년 동네 세탁소",
+"desc": "세탁하고 돈 번 기분 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.77,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E130.mp4",
+"poster": "v/ERA-E130.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "a10d29900eec091af8d35deac359f8c01ef7196d65a3a9b89072e57a581ca6c4"
+},
+{
 "id": "CL-F054",
 "s": "CL",
 "n": 1,
