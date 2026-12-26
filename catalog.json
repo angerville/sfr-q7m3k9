@@ -1500,6 +1500,48 @@
 "sha256": "f2c682b810a779398179451214a71812a3e4cefa52d5c0fdb0e8252ba3d10d3b"
 },
 {
+"id": "ERA-E79",
+"s": "ERA",
+"n": 790,
+"title": "1982년 엄마 미싱",
+"desc": "주머니 터져서 꿰매달랬더니 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.5,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E79.mp4",
+"poster": "v/ERA-E79.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "8c5bc530617c52cfd1c71eb5b5328da3577ec849f5a954a6d96eec808860b3cc"
+},
+{
+"id": "ERA-E80",
+"s": "ERA",
+"n": 800,
+"title": "2002년 공중전화 콜렉트콜",
+"desc": "엄마 나야! 아빠다 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 14.23,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E80.mp4",
+"poster": "v/ERA-E80.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "d6b0f3c655ae69fe6cbe33f68b8b005157f7aab4ad4441aa226e15c7f4547006"
+},
+{
+"id": "ERA-E81",
+"s": "ERA",
+"n": 810,
+"title": "2015년 보조배터리",
+"desc": "보조배터리와 두고 온 케이블 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.23,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E81.mp4",
+"poster": "v/ERA-E81.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "e9d525605e087391b1236dee28d8b77ece61ae124a73da4ecc98a628ffa3a7d3"
+},
+{
 "id": "CL-F034",
 "s": "CL",
 "n": 1,
