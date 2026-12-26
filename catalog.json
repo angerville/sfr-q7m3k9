@@ -2214,6 +2214,20 @@
 "sha256": "08990a6a1a4269390daef1c44f05d14eab9fb0e13557cc646089e628fcad923f"
 },
 {
+"id": "ERA-E129",
+"s": "ERA",
+"n": 1290,
+"title": "2004년 7월",
+"desc": "버스 번호 싹 바뀐 날 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 15.03,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E129.mp4",
+"poster": "v/ERA-E129.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "ec5be0e8828927126ccc5cd864cd2ccc73c8558382d9cf3d52873d1a14a97cf6"
+},
+{
 "id": "ERA-E130",
 "s": "ERA",
 "n": 1300,
@@ -2240,6 +2254,20 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "205109b0c94c4bde832b87c47be657873183245f35c2a7aecfe053f05f9ca858"
+},
+{
+"id": "ERA-E132",
+"s": "ERA",
+"n": 1320,
+"title": "2004년 은행",
+"desc": "통장정리만 하고 가자… · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.5,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E132.mp4",
+"poster": "v/ERA-E132.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "84a4e8a3140edad36094c3963391c0991688686474faf0cc5a6d12d1395636eb"
 },
 {
 "id": "CL-F059",
