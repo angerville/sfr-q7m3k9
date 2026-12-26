@@ -2214,6 +2214,20 @@
 "sha256": "a10d29900eec091af8d35deac359f8c01ef7196d65a3a9b89072e57a581ca6c4"
 },
 {
+"id": "ERA-E131",
+"s": "ERA",
+"n": 1310,
+"title": "2014년 카페 진동벨",
+"desc": "남의 진동벨에 벌떡…! · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 13.5,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E131.mp4",
+"poster": "v/ERA-E131.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "205109b0c94c4bde832b87c47be657873183245f35c2a7aecfe053f05f9ca858"
+},
+{
 "id": "CL-F054",
 "s": "CL",
 "n": 1,
