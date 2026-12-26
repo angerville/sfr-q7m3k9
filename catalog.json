@@ -2270,6 +2270,20 @@
 "sha256": "84a4e8a3140edad36094c3963391c0991688686474faf0cc5a6d12d1395636eb"
 },
 {
+"id": "ERA-E133",
+"s": "ERA",
+"n": 1330,
+"title": "2023년 배달앱 실시간 지도",
+"desc": "집 앞까지 왔는데…! · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 16.0,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E133.mp4",
+"poster": "v/ERA-E133.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "4cc75ff7011f35d98fba698413e774aeab78761a3bc0122858cf4211d7708da6"
+},
+{
 "id": "CL-F059",
 "s": "CL",
 "n": 1,
