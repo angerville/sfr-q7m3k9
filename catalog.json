@@ -674,6 +674,20 @@
 "sha256": "f7d38ac720401b0a0ee4fc807080ef544a5375768a356661912ce4a7e61f4887"
 },
 {
+"id": "ERA-E18",
+"s": "ERA",
+"n": 180,
+"title": "2002년 월드컵",
+"desc": "스포츠 만화 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 14.8,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E18.mp4",
+"poster": "v/ERA-E18.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "43c2879fc94bae6b430910773aeb3b0ebf2e018dc45cfc943efea9c9c0fc568c"
+},
+{
 "id": "ERA-E19",
 "s": "ERA",
 "n": 190,
@@ -770,6 +784,62 @@
 "w": "ERA",
 "batch": "era-BASE",
 "sha256": "7ea0cd7fe73a4330011bc99787e7e120b68662e99f600b504f387ee9f0df3da5"
+},
+{
+"id": "ERA-E26",
+"s": "ERA",
+"n": 260,
+"title": "1984년 두부 심부름",
+"desc": "레트로 4색 인쇄 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 10.0,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E26.mp4",
+"poster": "v/ERA-E26.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "91983fab160cd7246fcf3b213e7bff5bb45ddd0ab461bd5b29c7bbdcd06c5324"
+},
+{
+"id": "ERA-E27",
+"s": "ERA",
+"n": 270,
+"title": "1999년 친구 집전화",
+"desc": "색연필 감정만화 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 19.8,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E27.mp4",
+"poster": "v/ERA-E27.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "8689dbad2c748b0e1a944ad7548da30ff60df49b94d69e4b1610f1aa0a38b412"
+},
+{
+"id": "ERA-E28",
+"s": "ERA",
+"n": 280,
+"title": "2008년 숙제, 프린터 대참사",
+"desc": "종이 콜라주 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 13.4,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E28.mp4",
+"poster": "v/ERA-E28.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "2c4c2c76a2341fc9751d96482c590c50325da07488ffb05ab66aa42a2d387c97"
+},
+{
+"id": "ERA-E29",
+"s": "ERA",
+"n": 290,
+"title": "2006년 스티커사진",
+"desc": "스크랩북 만화 · 새 원화 · 신규 모션웹툰 (무음)",
+"dur": 13.07,
+"fix": "검수용 저용량 프록시",
+"src": "https://github.com/angerville/sfr-q7m3k9/releases/download/era-empathy-review-20261225/ERA-E29.mp4",
+"poster": "v/ERA-E29.webp",
+"w": "ERA",
+"batch": "era-BASE",
+"sha256": "f6aea5a998e98c23d58257e253866d34b1e7e1c1d0eaeb4b1fd26ef6be74570a"
 },
 {
 "id": "CL-F012",
